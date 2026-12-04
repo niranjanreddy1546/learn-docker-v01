@@ -1,3 +1,3 @@
 FROM almalinux:9
- dnf install -y nginx
+RUN dnf install -y nginx
 CMD ["nginx", "-g", "daemon off;"]
